@@ -26,5 +26,5 @@ Maintenant je me forme au Machine Learning pour optimiser la maintenance.
 Ce projet combine mes deux compétences.
 
 ## Contact
-- LinkedIn : [linkedin.com/in/jihed-abdellatif](https://linkedin.com/in/jihed-abdellatif)
+- LinkedIn :(https://www.linkedin.com/in/jihed-abdellatif-ing)
 - Email : jihedabdellatif50@gmail.com
